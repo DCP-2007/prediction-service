@@ -1,0 +1,25 @@
+{
+  "name": "prediction-service",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DCP-2007/prediction-service.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DCP-2007/prediction-service/issues"
+  },
+  "homepage": "https://github.com/DCP-2007/prediction-service#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "onnxruntime-node": "^1.31.1"
+  }
+}
