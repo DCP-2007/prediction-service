@@ -20,6 +20,10 @@
   "homepage": "https://github.com/DCP-2007/prediction-service#readme",
   "dependencies": {
     "express": "^5.3.0",
+    "mongoose": "^9.13.1",
     "onnxruntime-node": "^1.31.1"
+  },
+  "allowScripts": {
+    "onnxruntime-node@1.31.1": true
   }
 }
